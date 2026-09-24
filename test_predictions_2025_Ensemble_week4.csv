@@ -1,0 +1,261 @@
+season,date,home_team,away_team,actual_home_win,predicted_home_win_LR,predicted_home_win_RF,predicted_home_win_XG,binary_ensemble_vote,prob_ensemble_vote,actual_winner,predicted_winner_binary,predicted_winner_prob,correct_binary,correct_prob
+2026,9/24/2026,Coastal Carolina,Liberty,0,1,0,0,0,0,Liberty,Liberty,Liberty,TRUE,TRUE
+2026,9/25/2026,Temple,Army,0,0,0,0,0,0,Army,Army,Army,TRUE,TRUE
+2026,9/25/2026,Rutgers,Howard,1,1,1,1,1,1,Rutgers,Rutgers,Rutgers,TRUE,TRUE
+2026,9/25/2026,UAB,Navy,0,0,0,0,0,0,Navy,Navy,Navy,TRUE,TRUE
+2026,9/25/2026,Indiana,Northwestern,1,1,1,1,1,1,Indiana,Indiana,Indiana,TRUE,TRUE
+2026,9/25/2026,California,Clemson,0,1,1,1,1,1,Clemson,California,California,FALSE,FALSE
+2026,9/26/2026,Tennessee,Texas,0,0,0,0,0,0,Texas,Texas,Texas,TRUE,TRUE
+2026,9/26/2026,Ohio State,Illinois,1,1,1,1,1,1,Ohio State,Ohio State,Ohio State,TRUE,TRUE
+2026,9/26/2026,Texas Tech,Sam Houston,1,1,1,1,1,1,Texas Tech,Texas Tech,Texas Tech,TRUE,TRUE
+2026,9/26/2026,Louisville,Wake Forest,1,1,1,1,1,1,Louisville,Louisville,Louisville,TRUE,TRUE
+2026,9/26/2026,Baylor,Colorado,1,1,1,1,1,1,Baylor,Baylor,Baylor,TRUE,TRUE
+2026,9/26/2026,Pittsburgh,Bucknell,1,1,1,1,1,1,Pittsburgh,Pittsburgh,Pittsburgh,TRUE,TRUE
+2026,9/26/2026,Boston College,Virginia Tech,0,0,0,0,0,0,Virginia Tech,Virginia Tech,Virginia Tech,TRUE,TRUE
+2026,9/26/2026,Toledo,San Diego State,1,1,1,1,1,1,Toledo,Toledo,Toledo,TRUE,TRUE
+2026,9/26/2026,UTSA,Colorado State,1,1,1,1,1,1,UTSA,UTSA,UTSA,TRUE,TRUE
+2026,9/26/2026,Akron,UNLV,0,0,0,0,0,0,UNLV,UNLV,UNLV,TRUE,TRUE
+2026,9/26/2026,Kent State,Ball State,1,0,1,1,1,1,Kent State,Kent State,Kent State,TRUE,TRUE
+2026,9/26/2026,Kentucky,South Alabama,1,1,1,1,1,1,Kentucky,Kentucky,Kentucky,TRUE,TRUE
+2026,9/26/2026,Eastern Michigan,Lindenwood,1,1,1,1,1,1,Eastern Michigan,Eastern Michigan,Eastern Michigan,TRUE,TRUE
+2026,9/26/2026,Maryland,UCLA,0,1,1,1,1,1,UCLA,Maryland,Maryland,FALSE,FALSE
+2026,9/26/2026,Purdue,Notre Dame,0,0,0,0,0,0,Notre Dame,Notre Dame,Notre Dame,TRUE,TRUE
+2026,9/26/2026,Georgia State,Northern Illinois,1,1,1,1,1,1,Georgia State,Georgia State,Georgia State,TRUE,TRUE
+2026,9/26/2026,Florida State,Central Arkansas,1,1,1,1,1,1,Florida State,Florida State,Florida State,TRUE,TRUE
+2026,9/26/2026,Wyoming,Hawaii,0,0,1,1,1,1,Hawaii,Wyoming,Wyoming,FALSE,FALSE
+2026,9/26/2026,Georgia,Oklahoma,1,1,1,1,1,1,Georgia,Georgia,Georgia,TRUE,TRUE
+2026,9/26/2026,Florida,Ole Miss,1,0,0,0,0,0,Florida,Ole Miss,Ole Miss,FALSE,FALSE
+2026,9/26/2026,Iowa State,Utah,0,0,0,0,0,0,Utah,Utah,Utah,TRUE,TRUE
+2026,9/26/2026,Michigan,Iowa,1,1,1,1,1,1,Michigan,Michigan,Michigan,TRUE,TRUE
+2026,9/26/2026,UCF,TCU,0,0,0,0,0,0,TCU,TCU,TCU,TRUE,TRUE
+2026,9/26/2026,Duke,William & Mary,1,1,1,1,1,1,Duke,Duke,Duke,TRUE,TRUE
+2026,9/26/2026,Western Michigan,Boise State,0,0,0,0,0,0,Boise State,Boise State,Boise State,TRUE,TRUE
+2026,9/26/2026,Miami (OH),UConn,1,1,1,1,1,1,Miami (OH),Miami (OH),Miami (OH),TRUE,TRUE
+2026,9/26/2026,New Mexico State,New Mexico,0,0,0,0,0,0,New Mexico,New Mexico,New Mexico,TRUE,TRUE
+2026,9/26/2026,Buffalo,Robert Morris,1,1,1,1,1,1,Buffalo,Buffalo,Buffalo,TRUE,TRUE
+2026,9/26/2026,Ohio,Stonehill,1,1,1,1,1,1,Ohio,Ohio,Ohio,TRUE,TRUE
+2026,9/26/2026,Marshall,Gardner-Webb,1,1,1,1,1,1,Marshall,Marshall,Marshall,TRUE,TRUE
+2026,9/26/2026,Georgia Southern,Houston,0,0,0,0,0,0,Houston,Houston,Houston,TRUE,TRUE
+2026,9/26/2026,East Carolina,North Carolina Central,1,1,1,1,1,1,East Carolina,East Carolina,East Carolina,TRUE,TRUE
+2026,9/26/2026,Auburn,Vanderbilt,1,0,0,0,0,0,Auburn,Vanderbilt,Vanderbilt,FALSE,FALSE
+2026,9/26/2026,Penn State,Wisconsin,1,1,1,1,1,1,Penn State,Penn State,Penn State,TRUE,TRUE
+2026,9/26/2026,Michigan State,Nebraska,0,0,0,0,0,0,Nebraska,Nebraska,Nebraska,TRUE,TRUE
+2026,9/26/2026,Bowling Green,South Florida,0,0,0,0,0,0,South Florida,South Florida,South Florida,TRUE,TRUE
+2026,9/26/2026,Virginia,Delaware,1,1,1,1,1,1,Virginia,Virginia,Virginia,TRUE,TRUE
+2026,9/26/2026,Texas State,Incarnate Word,1,1,1,1,1,1,Texas State,Texas State,Texas State,TRUE,TRUE
+2026,9/26/2026,Florida International,Long Island University,1,1,1,1,1,1,Florida International,Florida International,Florida International,TRUE,TRUE
+2026,9/26/2026,Old Dominion,James Madison,0,0,0,0,0,0,James Madison,James Madison,James Madison,TRUE,TRUE
+2026,9/26/2026,Miami,Central Michigan,1,1,1,1,1,1,Miami,Miami,Miami,TRUE,TRUE
+2026,9/26/2026,Charlotte,Louisiana,0,0,0,0,0,0,Louisiana,Louisiana,Louisiana,TRUE,TRUE
+2026,9/26/2026,Alabama,South Carolina,1,1,1,1,1,1,Alabama,Alabama,Alabama,TRUE,TRUE
+2026,9/26/2026,Cincinnati,Kansas State,0,0,0,0,0,0,Kansas State,Kansas State,Kansas State,TRUE,TRUE
+2026,9/26/2026,West Virginia,Oklahoma State,1,1,1,1,1,1,West Virginia,West Virginia,West Virginia,TRUE,TRUE
+2026,9/26/2026,Tulane,Southern Miss,1,1,1,1,1,1,Tulane,Tulane,Tulane,TRUE,TRUE
+2026,9/26/2026,Arkansas State,Kennesaw State,1,1,1,1,1,1,Arkansas State,Arkansas State,Arkansas State,TRUE,TRUE
+2026,9/26/2026,Western Kentucky,Mercyhurst,1,1,1,1,1,1,Western Kentucky,Western Kentucky,Western Kentucky,TRUE,TRUE
+2026,9/26/2026,Jacksonville State,Middle Tennessee,1,1,1,1,1,1,Jacksonville State,Jacksonville State,Jacksonville State,TRUE,TRUE
+2026,9/26/2026,LSU,Texas A&M,1,1,1,1,1,1,LSU,LSU,LSU,TRUE,TRUE
+2026,9/26/2026,USC,Oregon,0,0,1,1,1,1,Oregon,USC,USC,FALSE,FALSE
+2026,9/26/2026,Washington State,Arizona,0,0,0,0,0,0,Arizona,Arizona,Arizona,TRUE,TRUE
+2026,9/26/2026,Utah State,Troy,1,0,0,0,0,0,Utah State,Troy,Troy,FALSE,FALSE
+2026,9/26/2026,North Texas,Houston Christian,1,1,1,1,1,1,North Texas,North Texas,North Texas,TRUE,TRUE
+2026,9/26/2026,NC State,App State,1,1,1,1,1,1,NC State,NC State,NC State,TRUE,TRUE
+2026,9/26/2026,Mississippi State,Missouri,1,0,1,1,1,0,Mississippi State,Mississippi State,Missouri,TRUE,FALSE
+2026,9/26/2026,Arkansas,Tulsa,1,1,1,1,1,1,Arkansas,Arkansas,Arkansas,TRUE,TRUE
+2026,9/26/2026,UL Monroe,Florida Atlantic,0,1,0,0,0,0,Florida Atlantic,Florida Atlantic,Florida Atlantic,TRUE,TRUE
+2026,9/26/2026,SMU,Missouri State,1,1,1,1,1,1,SMU,SMU,SMU,TRUE,TRUE
+2026,9/26/2026,UTEP,Oregon State,0,0,0,0,0,0,Oregon State,Oregon State,Oregon State,TRUE,TRUE
+2026,9/26/2026,Sacramento State,Massachusetts,0,1,0,0,0,1,Massachusetts,Massachusetts,Sacramento State,TRUE,FALSE
+2026,9/26/2026,Fresno State,Rice,1,1,1,1,1,1,Fresno State,Fresno State,Fresno State,TRUE,TRUE
+2026,9/26/2026,Stanford,Georgia Tech,0,0,0,0,0,0,Georgia Tech,Georgia Tech,Georgia Tech,TRUE,TRUE
+2026,9/26/2026,Nevada,Air Force,0,0,0,0,0,0,Air Force,Air Force,Air Force,TRUE,TRUE
+2026,9/26/2026,Washington,Minnesota,1,1,1,1,1,1,Washington,Washington,Washington,TRUE,TRUE
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
